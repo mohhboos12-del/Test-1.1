@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Baccara - روابط التواصل الاجتماعي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            transition: background 0.5s ease;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .profile {
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .profile p {
+            font-size: 16px;
+            opacity: 0.9;
+            max-width: 80%;
+            margin: 0 auto 5px;
+        }
+
+        .profile .tagline {
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 18px;
+            color: #ffd700;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .link {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .link:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .link i {
+            font-size: 24px;
+            margin-left: 15px;
+            width: 30px;
+            text-align: center;
+        }
+
+        .customize {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .customize h3 {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .bg-options {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .bg-option {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: transform 0.2s;
+        }
+
+        .bg-option:hover {
+            transform: scale(1.1);
+        }
+
+        .bg-option.active {
+            border-color: white;
+            box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+        }
+
+        @media (max-width: 480px) {
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .profile h1 {
+                font-size: 24px;
+            }
+            
+            .link {
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <!-- استبدلت صورة البروفايل بالصورة المخصصة -->
+            <img src="black-baccara-logo1.png.png" alt="Black Baccara Logo" class="profile-img">
+            <h1>Black Baccara Store</h1>
+            <p>مرحباً بكم في متجر Black Baccara</p>
+            <p class="tagline">Where You Can Change</p>
+        </div>
+
+        <div class="links">
+            <a href="#" class="link">
+                <i class="fab fa-facebook"></i>
+                <span>فيسبوك</span>
+            </a>
+            <a href="#" class="link">
+                <i class="fab fa-instagram"></i>
+                <span>إنستغرام</span>
+            </a>
+            <!-- رابط الواتساب المباشر -->
+            <a href="https://chat.whatsapp.com/GDTgQtxIp18BqXwamMrrAO" class="link" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>واتساب</span>
+            </a>
+        </div>
+
+        <div class="customize">
+            <h3>تغيير الخلفية</h3>
+            <div class="bg-options">
+                <div class="bg-option active" style="background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);" data-bg="linear-gradient(135deg, #6a11cb 0%, #2575fc 100%)"></div>
+                <div class="bg-option" style="background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%);" data-bg="linear-gradient(135deg, #ff6b6b 0%, #feca57 100%)"></div>
+                <div class="bg-option" style="background: linear-gradient(135deg, #00b894 0%, #0984e3 100%);" data-bg="linear-gradient(135deg, #00b894 0%, #0984e3 100%)"></div>
+                <div class="bg-option" style="background: linear-gradient(135deg, #a29bfe 0%, #fd79a8 100%);" data-bg="linear-gradient(135deg, #a29bfe 0%, #fd79a8 100%)"></div>
+                <div class="bg-option" style="background: linear-gradient(135deg, #fd9644 0%, #f15bb5 100%);" data-bg="linear-gradient(135deg, #fd9644 0%, #f15bb5 100%)"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // تغيير الخلفية
+        document.querySelectorAll('.bg-option').forEach(option => {
+            option.addEventListener('click', function() {
+                // إزالة النشط من جميع الخيارات
+                document.querySelectorAll('.bg-option').forEach(opt => {
+                    opt.classList.remove('active');
+                });
+                
+                // إضافة النشط للخيار المحدد
+                this.classList.add('active');
+                
+                // تغيير خلفية الصفحة
+                document.body.style.background = this.getAttribute('data-bg');
+            });
+        });
+
+        // إضافة تأثير عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(function() {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
